@@ -1,4 +1,4 @@
-package com.vaultguard.aegis_engine.repository;
+package com.vaultguard.aegis_engine.respository;
 
 import com.vaultguard.aegis_engine.model.CodeScanEvent;
 import org.springframework.data.jpa.repository.JpaRepository;
