@@ -28,3 +28,5 @@ npm start
 ## How it works
 
 Transaction -> Kafka -> consumer -> Python scorer -> database -> WebSocket -> dashboard.
+<img width="885" height="541" alt="image" src="https://github.com/user-attachments/assets/ab928dd2-c81c-4798-8017-d16610ec13fa" />
+
