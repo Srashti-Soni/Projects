@@ -1,0 +1,22 @@
+# Java / Maven
+target/
+*.class
+*.jar
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Node
+node_modules/
+build/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Secrets and OS files
+.env
+.DS_Store

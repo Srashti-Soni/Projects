@@ -5,6 +5,7 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/vaultguard/fintech-engine/fintech-engine/pom.xml" />
+        <option value="$PROJECT_DIR$/vaultguard/aegis-engine/pom.xml" />
       </list>
     </option>
   </component>
